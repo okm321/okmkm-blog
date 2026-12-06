@@ -10,8 +10,10 @@
     width: fit-content;
     padding: 0.5em 1em;
     border-radius: 8px 8px 0 0;
-
-    font-size: var(--font-size_s);
+    font-size: var(--font-size_12);
+    line-height: 1;
+    letter-spacing: 0;
+    font-weight: 700;
   }
 
   pre {
@@ -28,12 +30,12 @@
       display: block;
       width: fit-content;
       min-width: 100%;
-      line-height: 1.4;
-      font-size: var(--font-size_base);
-
-      @media (max-width: 768px) {
-        font-size: var(--font-size_s);
-      }
+      font-family: var(--font_mono);
+      font-variant-ligatures: none;
+      font-size: var(--font-size_14);
+      line-height: 1.75;
+      letter-spacing: 0;
+      font-weight: 400;
 
       :global(.diff) {
         margin: 0 -1em;

@@ -71,7 +71,10 @@
 .metadata {
   border-top: 2px solid var(--color_article-border);
   padding: 1rem;
-  font-weight: bold;
   text-align: center;
-  font-size: var(--font-size_xs);
+  font-size: var(--font-size_13);
+  line-height: 1.6;
+  letter-spacing: 0;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
 }

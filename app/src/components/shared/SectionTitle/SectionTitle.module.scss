@@ -3,9 +3,12 @@
 .sectionTitle {
   text-align: center;
   margin: 3rem 0;
-  font-family: var(--font_rubik_doodle_shadow);
+  font-family: var(--font_display);
 
   &__title {
-    font-size: var(--font-size_xxxl);
+    font-size: var(--font-size_44);
+    line-height: 1;
+    letter-spacing: 0;
+    font-weight: 400;
   }
 }

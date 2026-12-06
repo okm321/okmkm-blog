@@ -3,15 +3,21 @@
 :root {
   --space_base: 4px;
 
-  --font-size_xxxxl: #{g.$font-size-xxxxl};
-  --font-size_xxxl: #{g.$font-size-xxxl};
-  --font-size_xxl: #{g.$font-size-xxl};
-  --font-size_xl: #{g.$font-size-xl};
-  --font-size_l: #{g.$font-size-l};
-  --font-size_base: #{g.$font-size-m};
-  --font-size_s: #{g.$font-size-s};
-  --font-size_xs: #{g.$font-size-xs};
-  --font-size_xxs: #{g.$font-size-xxs};
+  --font-size_80: #{g.$font-size-80};
+  --font-size_44: #{g.$font-size-44};
+  --font-size_30: #{g.$font-size-30};
+  --font-size_27: #{g.$font-size-27};
+  --font-size_24: #{g.$font-size-24};
+  --font-size_20: #{g.$font-size-20};
+  --font-size_17: #{g.$font-size-17};
+  --font-size_15: #{g.$font-size-15};
+  --font-size_14: #{g.$font-size-14};
+  --font-size_13: #{g.$font-size-13};
+  --font-size_12: #{g.$font-size-12};
+
+  --font_sans: var(--font_figtree), var(--font_zen_kaku_gothic_new), sans-serif;
+  --font_display: var(--font_rubik_doodle_shadow), var(--font_figtree), sans-serif;
+  --font_mono: var(--font_jetbrains_mono), ui-monospace, monospace;
 
   --color_code-block-diff-remove-bg: #{g.$red-800};
   --color_code-block-diff-remove-symbol: #{g.$red-300};
@@ -117,12 +123,7 @@ html {
   background: var(--color_f-bg-default);
   color: var(--color_f-text-default);
   transition: background 0.3s;
-  font-size: --var(font-size_base);
-  font-family: var(--font_figtree), var(--font_noto_sans_jp), sans-serif;
-
-  @media (max-width: 420px) {
-    font-size: var(--font-size_s);
-  }
+  font-family: var(--font_sans);
 }
 
 *:focus-visible {

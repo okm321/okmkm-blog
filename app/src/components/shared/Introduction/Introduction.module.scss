@@ -29,7 +29,7 @@
   > p {
     text-align: center;
     margin-top: 0.5rem;
-    font-size: var(--font-size_xl);
+    font-size: var(--font-size_20);
   }
 }
 
@@ -52,7 +52,7 @@
       height: 7em;
 
       @media (max-width: 768px) {
-        font-size: var(--font-size_xs);
+        font-size: var(--font-size_12);
         width: 6em;
         height: 6em;
       }

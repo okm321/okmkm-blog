@@ -1,5 +1,10 @@
 import { ColorThemeProvider } from "@/providers/ColorThemeProvider";
-import { Figtree, Noto_Sans_JP, Rubik_Doodle_Shadow } from "next/font/google";
+import {
+	Figtree,
+	JetBrains_Mono,
+	Rubik_Doodle_Shadow,
+	Zen_Kaku_Gothic_New,
+} from "next/font/google";
 import "@/styles/styles.scss";
 import { Footer } from "@/components/shared/Footer";
 import { Header } from "@/components/shared/Header";
@@ -16,16 +21,22 @@ const RubikDoodleShadowFont = Rubik_Doodle_Shadow({
 	subsets: ["latin"],
 });
 
-const NotoSansJPFont = Noto_Sans_JP({
-	weight: ["400", "700"],
-	variable: "--font_noto_sans_jp",
+const ZenKakuGothicNewFont = Zen_Kaku_Gothic_New({
+	weight: ["400", "500", "700"],
+	variable: "--font_zen_kaku_gothic_new",
 	subsets: ["latin"],
+	preload: false,
 });
 
 const FigtreeFont = Figtree({
-	weight: ["400", "700"],
 	variable: "--font_figtree",
 	subsets: ["latin"],
+});
+
+const JetBrainsMonoFont = JetBrains_Mono({
+	variable: "--font_jetbrains_mono",
+	subsets: ["latin"],
+	preload: false,
 });
 
 export const metadata: Metadata = {
@@ -52,7 +63,11 @@ export default function RootLayout({
 	children: React.ReactNode;
 }>) {
 	return (
-		<html lang="ja" suppressHydrationWarning>
+		<html
+			lang="ja"
+			suppressHydrationWarning
+			className={`${RubikDoodleShadowFont.variable} ${ZenKakuGothicNewFont.variable} ${FigtreeFont.variable} ${JetBrainsMonoFont.variable}`}
+		>
 			<head>
 				<script
 					// biome-ignore lint/security/noDangerouslySetInnerHtml: This is a script tag
@@ -69,9 +84,7 @@ export default function RootLayout({
 				<GoogleAnalytics gaId={process.env.GA_ID as string} />
 				<GoogleTagManager gtmId={process.env.GTM_ID as string} />
 			</head>
-			<body
-				className={`${RubikDoodleShadowFont.variable} ${NotoSansJPFont.variable} ${FigtreeFont.variable} ${RubikDoodleShadowFont.className} ${NotoSansJPFont.className} ${FigtreeFont.className}`}
-			>
+			<body>
 				<ColorThemeProvider>
 					<Layout
 						header={<Header />}

@@ -2,6 +2,16 @@
 
 .markdown {
   overflow-wrap: break-word;
+  max-width: 680px;
+  margin: 0 auto;
+  font-size: var(--font-size_17);
+  line-height: 2;
+  letter-spacing: 0.04em;
+  font-weight: 400;
+
+  @media (max-width: 640px) {
+    font-size: 1rem;
+  }
 
   &> :first-child {
     margin-top: 0;
@@ -13,51 +23,54 @@
   h4,
   h5,
   h6 {
-    font-weight: 600;
-    letter-spacing: -0.01em;
+    font-weight: 700;
+    font-feature-settings: "palt";
   }
 
   >h1 {
-    font-size: var(--font-size_xxxl);
-    margin-top: 1.875em;
+    font-size: var(--font-size_27);
+    margin-top: 3.2em;
     margin-bottom: 1em;
     padding-bottom: 0.5em;
     border-bottom: 1px solid var(--color_heading-border);
-    line-height: 1.8;
+    line-height: 1.5;
+    letter-spacing: 0.02em;
   }
 
   >h2 {
-    font-size: var(--font-size_xxl);
-    margin-top: 2.3em;
+    font-size: var(--font-size_27);
+    margin-top: 3.2em;
     margin-bottom: 0.68em;
     padding-bottom: 0.25em;
     border-bottom: 1px solid var(--color_heading-border);
-    line-height: 1.8;
+    line-height: 1.5;
+    letter-spacing: 0.02em;
   }
 
   >h3 {
-    font-size: var(--font-size_xl);
-    margin-top: 2.2em;
+    font-size: var(--font-size_20);
+    margin-top: 2.4em;
     margin-bottom: 0.4em;
-    line-height: 1.8;
+    line-height: 1.6;
+    letter-spacing: 0.02em;
   }
 
   >h4 {
-    font-size: var(--font-size_l);
+    font-size: var(--font-size_17);
     margin-top: 2.2em;
     margin-bottom: 0.3em;
     line-height: 1.8;
   }
 
   >h5 {
-    font-size: var(--font-size_base);
+    font-size: var(--font-size_15);
     margin-top: 2em;
     margin-bottom: 0.25em;
     line-height: 1.8;
   }
 
   >h6 {
-    font-size: var(--font-size_base);
+    font-size: var(--font-size_15);
     margin-top: 1.25em;
     margin-bottom: 0.25em;
     line-height: 1.8;
@@ -65,12 +78,11 @@
 
   >p {
     margin-top: 0.25em;
-    line-height: 1.8;
     white-space: pre-wrap;
   }
 
   p+p {
-    margin-top: 1.25em;
+    margin-top: 1.4em;
   }
 
   >ol {
@@ -115,7 +127,7 @@
 
   blockquote {
     white-space: pre-wrap;
-    font-size: 0.95em;
+    font-size: var(--font-size_15);
     margin: 1.5rem 0;
     padding: 0.5rem 0 0.5rem 0.8rem;
     color: var(--color_blockquote-text);
@@ -136,11 +148,13 @@
   }
 
   table {
-    font-size: 0.95em;
+    font-size: var(--font-size_14);
+    line-height: 1.75;
+    letter-spacing: 0.02em;
+    font-weight: 500;
     margin: 1.2rem auto;
     width: auto;
     border-collapse: collapse;
-    line-height: 1.5;
     word-break: normal;
     display: block;
     overflow: auto;

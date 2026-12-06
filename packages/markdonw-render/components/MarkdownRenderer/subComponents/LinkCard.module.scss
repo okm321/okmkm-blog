@@ -23,7 +23,7 @@
 
   &__title {
     font-weight: bold;
-    font-size: var(--font-size_l);
+    font-size: var(--font-size_17);
     // 2行目から3点リーダー
     overflow: hidden;
     text-overflow: ellipsis;
@@ -33,7 +33,7 @@
     -webkit-box-orient: vertical;
 
     @media (max-width: 768px) {
-      font-size: var(--font-size_m);
+      font-size: var(--font-size_15);
     }
   }
 
@@ -42,21 +42,21 @@
     overflow: hidden;
     text-overflow: ellipsis;
     white-space: nowrap;
-    font-size: var(--font-size_s);
+    font-size: var(--font-size_14);
     color: var(--color_article-link-card-description);
 
     @media (max-width: 768px) {
-      font-size: var(--font-size_xs);
+      font-size: var(--font-size_12);
     }
   }
 
   &__url {
-    font-size: var(--font-size_s);
+    font-size: var(--font-size_14);
     margin-top: 1rem;
     color: var(--color_article-link-card-url);
 
     @media (max-width: 768px) {
-      font-size: var(--font-size_xs);
+      font-size: var(--font-size_12);
     }
 
     >img {

@@ -3,4 +3,10 @@
   border-radius: 4px;
   display: inline-block;
   background: var(--color_inline-code-bg);
+  font-family: var(--font_mono);
+  font-variant-ligatures: none;
+  font-size: 0.84em;
+  line-height: inherit;
+  letter-spacing: 0;
+  font-weight: 400;
 }

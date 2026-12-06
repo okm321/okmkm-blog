@@ -14,7 +14,7 @@
   display: flex;
   flex-direction: column;
   gap: 1.25rem;
-  font-size: var(--font-size_s);
+  font-size: var(--font-size_14);
   letter-spacing: 0.02em;
 }
 
@@ -42,9 +42,9 @@
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
-  font-size: var(--font-size_l);
+  font-size: var(--font-size_17);
   font-weight: 700;
-  font-family: var(--font_rubik_doodle_shadow), var(--font_noto_sans_jp), sans-serif;
+  font-family: var(--font_display);
   min-height: 3.75rem; /* ヘッダーと同じ高さを確保 */
   padding-left: 3rem;
   background-image: url("/rounded_face.png");
@@ -55,7 +55,7 @@
 
 .copy {
   color: rgba(248, 248, 248, 0.72);
-  font-size: var(--font-size_xs);
+  font-size: var(--font-size_12);
   text-align: center;
   width: 100%;
   margin: 0;

@@ -1,18 +1,19 @@
 @use 'shared-styles/global' as g;
 
 .articleHeader {
-  max-width: 600px;
+  max-width: 680px;
   margin: 0 auto 4rem;
   text-align: center;
 
   &__title {
-    font-weight: bold;
     padding: 2.5em 0;
-    font-size: var(--font-size_xxl);
-    line-height: 1.7;
-    display: inline-block;
+    font-size: clamp(var(--font-size_30), 4.4vw, var(--font-size_44));
+    line-height: 1.45;
+    letter-spacing: 0.01em;
+    font-weight: 700;
+    font-feature-settings: "palt";
+    word-break: auto-phrase;
     text-align: left;
-    margin: 0 auto;
   }
 
   &__date {
@@ -20,7 +21,7 @@
     line-height: 1.5;
 
     &--text {
-      font-size: var(--font-size_s);
+      font-size: var(--font-size_14);
       color: var(--color_article-date);
     }
   }
