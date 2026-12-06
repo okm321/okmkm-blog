@@ -24,13 +24,13 @@
 		"@storybook/react-vite": "^8.5.3",
 		"@storybook/test": "^8.5.3",
 		"@types/node": "^20.17.16",
-		"@types/react": "^18.3.18",
+		"@types/react": "^19",
 		"prop-types": "^15.8.1",
 		"storybook": "^8.5.3"
 	},
 	"dependencies": {
-		"react": "19.2.3",
-		"react-dom": "19.2.3",
+		"react": "19.3.1",
+		"react-dom": "19.3.1",
 		"shiki": "^1.29.2"
 	}
 }
