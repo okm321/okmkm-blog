@@ -5,6 +5,7 @@ import {
 import type { RootContentMap } from "mdast";
 import { codeToHtml } from "shiki";
 import classes from "./CodeNode.module.scss";
+import { MermaidNodeClient } from "./MermaidNodeClient";
 
 async function highlightWithShiki(
 	code: string,
@@ -38,6 +39,10 @@ function getFilenameFromMeta(meta: string | null | undefined): string | null {
 }
 
 export async function CodeNode({ node }: { node: RootContentMap["code"] }) {
+	if (node.lang === "mermaid") {
+		return <MermaidNodeClient code={node.value} />;
+	}
+
 	const lang = node.lang ?? "";
 	const filename = getFilenameFromMeta(node.meta);
 	const highlightedCode = await highlightWithShiki(node.value, lang, filename);
